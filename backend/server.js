@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 5001;
 
 app.use(cors({
     origin: [
-        'https://huntsmanmarch.vercel.app',
+        'https://redemption-form.vercel.app',
         'http://localhost:5173'
     ],
     credentials: true
